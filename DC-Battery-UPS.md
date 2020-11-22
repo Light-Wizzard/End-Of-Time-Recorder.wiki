@@ -11,3 +11,4 @@ We will connect them in series from positive to negative, 6 batteries in series 
 
 We can use a BMS 6S LTO BMS with balance 80A 100A 120A 150A 200A 400A quick charging for LTO batteries connected in 6 series.
 
+![6S-LTO-BMS](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/6S-LTO-BMS.png)
