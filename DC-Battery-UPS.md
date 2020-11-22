@@ -8,3 +8,6 @@ I will use the 6PCS YINLONG 2.3V 30ah 35ah 40ah LTO Battery cell 66160H 2.4V Lit
 ![Yinlong Chart](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Yinlong-LTO-35-Amp-Chart.png)
 
 We will connect them in series from positive to negative, 6 batteries in series at 2.3 vdc each is 13.8 volts DC.
+
+We can use a BMS 6S LTO BMS with balance 80A 100A 120A 150A 200A 400A quick charging for LTO batteries connected in 6 series.
+
