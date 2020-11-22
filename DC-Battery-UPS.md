@@ -3,4 +3,6 @@ I will use the 6PCS YINLONG 2.3V 30ah 35ah 40ah LTO Battery cell 66160H 2.4V Lit
 
 
 6 of these batteries cost under $500 and you do not have to change them for 25 years, making them cheap.
-![Yinlong](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Yinlong-Battery-6.png)
+![Yinlong Battery](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Yinlong-Battery-6.png)
+
+![Yinlong Chart](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Yinlong-LTO-35-Amp-Chart.png)
