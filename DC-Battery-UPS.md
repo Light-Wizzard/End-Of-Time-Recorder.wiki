@@ -1,2 +1,2 @@
 # DC Battery UPS
-TBD
+I will use the 6PCS YINLONG 2.3V 30ah 35ah 40ah LTO Battery cell 66160H 2.4V Lithium Titanium Oxide Battery for E-bike Automobiles Buses Railroad Cars RV (2.3V 40Ah×6pcs (66mm×160mm)), these have around 20,000 recharge cycles, and last about 25 years between replacement, that will only get us to the Year 2045, so we will need to replace this battery then, and we need to recharge it.
