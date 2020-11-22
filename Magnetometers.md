@@ -20,7 +20,7 @@ I will use this Military-Grade Magnetometer Compensation Chip PNI RM3100 High-Ac
 
 ![RM3100](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/RM3100.png)
 
-Product document: https://wiki.wit-motion.com/english
+Product document: http://wiki.wit-motion.com/english/doku.php
 
 1. The RM3100 Geomagnetic Sensor is the highest performance sensor in its class with over 10 times better resolution and over 20 times lower noise than the leading Hall Effect sensor.
 2. It makes precise magnetic field measurements, which enables accurate calculation tracking.
