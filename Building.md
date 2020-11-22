@@ -7,7 +7,7 @@ First you need to get all the parts, I am not going to provide any links for thi
 
 These parts are either a Hat, that directly attaches to the board, or either an I2C or SPI connector, so we will only need to connect the right pins, using a cable.
 
-The Sensor Box is a project of its own, I will update that link here.
+The Sensor Box is a project of its own, [Sensor Box](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Sensor-Box).
 
 The Battery Box is also a separate project I will update that link here.
 
