@@ -9,6 +9,6 @@ These parts are either a Hat, that directly attaches to the board, or either an 
 
 The Sensor Box is a project of its own, [Sensor Box](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Sensor-Box).
 
-The Battery Box is also a separate project I will update that link here.
+The Battery Box is also a separate project [DC Battery UPS](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/DC-Battery-UPS).
 
 You need to physically separate the Battery and PI with Cell/Internet and WiFi, from the Magnetometer, with a POE I2C and POE SPI cable, I will update that link here.
