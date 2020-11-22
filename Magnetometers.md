@@ -33,3 +33,8 @@ Main Feature:
 2. Consumption current: typical 10mA
 3. Interface: SPI
 4. Providing STM32 demon code 
+
+For under $75 I will add this 4G / 3G / GNSS HAT Module for Raspberry Pi Zero/Zero W/Zero WH/2B/3B/3B+/4B/Jetson Nano, Based on SIM7600A-H, 4G Communication and GNSS Positioning Module Support LTE CAT4 up to 150Mbps 
+![4G PI Hat](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/HAT-for-Raspberry-Pi-4G.png),
+4G gives me Cell phone and Internet access to this Device.
+
