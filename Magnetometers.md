@@ -26,6 +26,7 @@ Product document: https://wiki.wit-motion.com/english
 2. It makes precise magnetic field measurements, which enables accurate calculation tracking.
 3. Geomagnetic sensors are used to measure the earth’s magnetic field; however, in real world conditions, the earth’s magnetic field is been distorted by other surrounding fields. System components such as batteries, shielding materials, or motors will distort the geomagnetic field near the sensors.
 4. An additional design challenge is the changing magnetic environment that temporarily distorts the field like metal parts in furniture, a passing car, or nearby cell phones and computers. Geomagnetic sensors must first be able to see the different magnetic fields in order for the designer to separate earth’s magnetic distortion error correction a snap, and ultimately allowing you to easily and accurately calculate absolute orientation and heading.
+
 Main Feature:
 
 1. Input voltage: 3.3V
