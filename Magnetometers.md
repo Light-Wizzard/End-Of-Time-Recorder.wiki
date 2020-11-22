@@ -8,15 +8,15 @@ One Magnetometer I would incorporate into this End of Time Recorder, is describe
 
 ![Sense HAT](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Sense_HAT_B.png)
 
-That will connect to this
+That will connect to this to a PI 4 with 8GB RAM
 
 ![PI 4 with 8GB RAM](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/PI-4-8GB.png)
 
-This only gives us Direction, and we also need Strength, so we need two Magnetometers for this project, and the other one will connect to this
+This only gives us Direction, and we also need Strength, so we need two Magnetometers for this project, and the other one will connect to this Arduino Mega, and connect the USB to the PI, so I can program it any time I want to.
 
 ![Arduino Mega](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Arduino-Mega.png)
 
-I will use this [Military-Grade Magnetometer Compensation Chip] PNI RM3100 High-Accuracy Magnetometer Geomagnetism, Magnet Field Sensor, High-Revolution Electronic Compass Module for Development Project 
+I will use this Military-Grade Magnetometer Compensation Chip PNI RM3100 High-Accuracy Magnetometer Geomagnetism, Magnet Field Sensor, High-Revolution Electronic Compass Module for Development Project 
 
 ![RM3100](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/RM3100.png)
 
