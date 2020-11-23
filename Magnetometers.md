@@ -88,4 +88,4 @@ Kepler, Newton, Halley, and Tesla, led me to find this Magnetic Signature of our
 
 This is not the same as measuring out Magnetosphere, this is only measuring the internal magnetic signature of our planet, by identifying it as a frequency in order to monitor its strength, and factor out all other factors.
 
-Particles of conducting material in close proximity to each other in high altitude, or upper space orbiting our Earth.
+Particles of conducting material in close proximity to each other in high altitude, or upper space orbiting our Earth, will tend to clump together, like rice, as such, any clumping is a sign of Gravity taking pace when particles are near each other in space, on Earth in a gel is another story, but as long as you do not clump the particles together, they should not clump together without gravity, but in both cases, they will align themselves physically, so their polarity can be read visually with cameras with pattern recognition built-in.
