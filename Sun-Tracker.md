@@ -3,12 +3,13 @@ Tracking the Sun while the Magnetosphere is in flux, means we cannot rely on Mag
 
 You need to have an array of Light sensors, all measuring different types or spectrum of frequencies of Light, so we know what type of Light we are tracking, and can identify it is the Sun, Moon, and even what type of Flashlight bulb, or LED characteristics, and know what reflected Light is, so we do not end up cashing reflections from reflectors, broken glass, windows, shiny objects, passing vehicles, Aircraft, or someone with a flashlight. 
 
+## Ball-Screw or Leadscrew with Anti-Backlash and Servo Driven
 I like the concept of using Ball-Screw or Leadscrew with Anti-Backlash and Servo Driven because they provide stability when not in use, and very fine control when they are, and can be locked down, and give us more degrees of adjustment over most other systems, so the screw size is very important since it is proving that stability, so make it for industrial use, we dust control tubes, that slide between each other like a telescoping slide mechanism with an O-ring in it to prevent dust from getting in, much like a Trombone, we want this machine to run for years, so it must be weatherproof, so waterproof, Lightning safe, Sunproof, Earthquake proof, and so on, so we need a stable and reliable way of keeping this level, and tracking both the Sun and Moon only. 
 
-You need two Ball-Screws joined together to create an anti-backlash 
+You need two Ball-Screws joined together to create an Anti-Backlash device, that takes up any slack when moving up and down or forward and backwards, the threads cause this slack, and we need this stable.
 
 ![Ball-Screw](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Ball-Screw.png) 
 
-Leadscrew with anti-backlash 
+Leadscrew with Anti-Backlash 
 
 ![Leadscrew](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Leadscrew.png) 
