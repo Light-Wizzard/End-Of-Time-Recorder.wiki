@@ -1,2 +1,2 @@
 # Cables
-TBD
+I have to buy all the parts in order to make cables from them, but basically you need DC Power Cables, and those have a limited length, they act like antennas so they must be RF shielded, and be a separate cable from the I2C or SPI buss cables, that also need to be RF shielded cables.
