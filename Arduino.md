@@ -1,8 +1,8 @@
 # Welcome to the End-Of-Time-Recorder Arduino Wiki! 
 
-I would like to use the Arduino Nano and deal with 3 volts, this would require 2 or more of them if I needed the pins of the Arduino Mega, and if you can get an Arduino Mega or Uno in a 3 volts, that would work also, but I want to design a low voltage system that can run off a battery, at the same time, my Cell Phone 4G module needs 5 volts, so I need to use a 5 volt model like the Mega, Uno, or Nano, but if you wanted it without Cell and Internet, you can use 3 volts, instead I will just use a PI Hat for that, so I only need the Arduino to talk to I2C and SPI buses. 
+I would like to use the Arduino Nano and deal with 3 volts, this would require 2 or more of them if I needed the pins of the Arduino Mega, and if you can get an Arduino Mega or Uno in a 3-volts, that would work also, but I want to design a low voltage system that can run off a battery, at the same time, my Cell Phone 4G module needs 5 volts, so I need to use a 5 volt model like the Mega, Uno, or Nano, but if you wanted it without Cell and Internet, you can use 3 volts, instead I will just use a PI Hat for that, so I only need the Arduino to talk to I2C and SPI buses. 
 
-## Arduino Due for under $50 
+## Arduino Due for around $50 
 ![Arduino Due](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Arduino-Due.png) 
 The Arduino Due is a microcontroller board based on the Atmel SAM3X8E ARM Cortex-M3 CPU. It is the first Arduino board based on a 32-bit ARM core microcontroller. It has 54 digital input/output pins (of which 12 can be used as PWM outputs), 12 analog inputs, 4 UARTs (hardware serial ports), an 84 MHz clock, an USB OTG capable connection, 2 DAC (digital to analog), 2 TWI, a power jack, an SPI header, a JTAG header, a reset button and an erase button. 
 
