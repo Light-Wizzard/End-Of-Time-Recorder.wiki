@@ -1,9 +1,6 @@
 # Sensor Box
-
 I will use this Military-Grade Magnetometer Compensation Chip PNI RM3100 High-Accuracy Magnetometer Geomagnetism, Magnet Field Sensor, High-Revolution Electronic Compass Module for Development Project 
-
 ![RM3100](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/RM3100.png)
-
 Product document: http://wiki.wit-motion.com/english/doku.php
 
 1. The RM3100 Geomagnetic Sensor is the highest performance sensor in its class with over 10 times better resolution and over 20 times lower noise than the leading Hall Effect sensor.
@@ -13,9 +10,10 @@ Product document: http://wiki.wit-motion.com/english/doku.php
 
 Main Feature:
 
-1. Input Voltage: 3.3V
-2. Consumption current: typical 10mA
+1. Input Voltage: 3.3 Volts
+2. Consumption current: typical 10 mA
 3. Interface: SPI
 4. Providing STM32 demon code 
 
-This will require a Power over SPI cable, and needs to be kept long enough away from the PI to have it interfere with this unit.
+This will require a Power over SPI cable, and needs to be as long enough away from the PI to have it interfere with this unit, but still work as a Power and SPI cable, so there is limitations to length.
+
