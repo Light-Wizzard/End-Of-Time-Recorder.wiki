@@ -40,4 +40,14 @@ GY-906 MLX90614ESF Non-contact Infrared Temperature Sensor Module IIC I2C Serial
 
  
 
+Adafruit 4162 VEML7700 Lux Sensor - I2C Light Sensor 
+
+![4162](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Adafruit-4162-VEML7700-Lux-Sensor.png) 
+
  
+
+MAX44009 Digital Ambient light Sensor Light Intensity Sensor Module I2C interface Output Development Board 
+
+ 
+
+![MAX44009](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/MAX44009-Digital-Ambient-light-Sensor.png) 
