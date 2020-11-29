@@ -1,6 +1,6 @@
 # End of Time Recorder Videos
 
-[Video is here, and words are before for now](http://LightWizzard.com/video/911/EOT-Recorder.m4v)
+[Video is here, the words below are what I will record](http://LightWizzard.com/video/911/EOT-Recorder.m4v)
 
 Most people will wait till the Movie comes out, in this case, it is a video series, and as normal, it takes a long time to Animate Videos in Blender, and then I have to write the Audio Script, which is what this is, and read it, and I will put in the background Music I wrote and performed, for this video series, which starts with the End Of Time Recorder, and then My Life as a Military Dog, where I explain all this in more detail, so Step By Step, we will look at this project, and talk about why you might be interested in it, even if you believe this will never happen since the Universe does not care if you believe this will happen.
 
