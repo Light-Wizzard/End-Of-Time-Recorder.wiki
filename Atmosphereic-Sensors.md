@@ -24,7 +24,7 @@ Barometric Pressure has a fluctuation table that you can refer to, we will not b
 
  
 
-CS811 Carbon Dioxide CO2 VOCs Air Quality Gas Sensor Module for Arduino 
+We can use different types of gas sensors like the CS811 Carbon Dioxide CO2 VOCs Air Quality Gas Sensor Module for the Arduino, so we know what type of Atmosphere we are sensing, we need many more types of Gas Detectors,  
 
  
 
@@ -32,7 +32,7 @@ CS811 Carbon Dioxide CO2 VOCs Air Quality Gas Sensor Module for Arduino
 
  
 
-GY-906 MLX90614ESF Non-contact Infrared Temperature Sensor Module IIC I2C Serial for Arduino 
+We need both physical and non-contact temperature readings, we can use the GY-906 MLX90614ESF Non-contact Infrared Temperature Sensor Module IIC I2C Serial for Arduino, in combination with probes. 
 
  
 
@@ -40,13 +40,13 @@ GY-906 MLX90614ESF Non-contact Infrared Temperature Sensor Module IIC I2C Serial
 
  
 
-Adafruit 4162 VEML7700 Lux Sensor - I2C Light Sensor 
+We need to monitor every spectrum of Light we can, so one of many types of sensors like Adafruit 4162 VEML7700 Lux Sensor - I2C Light Sensor, can detect specific types of Light. 
 
 ![4162](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Adafruit-4162-VEML7700-Lux-Sensor.png) 
 
  
 
-MAX44009 Digital Ambient light Sensor Light Intensity Sensor Module I2C interface Output Development Board 
+Ambient Light sensors like the MAX44009 Digital Ambient light Sensor Light Intensity Sensor Module I2C interface Output Development Board 
 
  
 
@@ -54,8 +54,16 @@ MAX44009 Digital Ambient light Sensor Light Intensity Sensor Module I2C interfac
 
  
 
-I2C Ultrasonic Sensor | MB1202-000 I2CXL-MaxSonar-EZ0 | Ranges from 25cm to 765cm 
+We also need to monitor Sound, Earthquakes are load, so we can use the I2C Ultrasonic Sensor, MB1202-000 I2CXL-MaxSonar-EZ0, with Ranges from 25cm to 765cm 
 
  
 
 ![Ultrasonic Sensor](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/I2C-Ultrasonic-Sensor.png) 
+
+ 
+
+We also need to monitor our Ground for moisture, since a dry Ground is not Ground, so we can use the Adafruit 4026 Stemma Soil Sensor - I2C Capacitive Moisture Sensor, to monitor Ground. 
+
+![4026](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/Adafruit-Soil-Sensor.png) 
+
+ 
