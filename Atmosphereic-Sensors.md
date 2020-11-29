@@ -1,0 +1,2 @@
+# Atmospheric-Sensors
+There are many types of Atmospheric Sensors, besides Gas Analyzers that can determine what types of Gases make up our Atmosphere, I will incorporate as many as I can, in Star Trek they called them Tricorders, in Star Wars they were Sensors, in Harry Potter a Wand, and in Science, we call them Atmospheric-Sensors, so that is what I will call them.
