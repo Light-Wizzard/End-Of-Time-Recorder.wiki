@@ -32,5 +32,7 @@ A Rose Pad by any other name is still a Rose
 
 A Rose Pad is used to align the compass on any Aircraft, and we will use 3 of them in this project, the bottom Rose is used to align the Pole to Magnetic North, then you have an x and a y-axis worm gear stepper motors with self-locking anti-backup devices built-in, but a shaft-brake would be required if this has too much slack or not enough holding power. 
 
+I designed a Stabilizing Plateform Unit or SPU, that I mount the Stellar Tracker to, so we can find the North Star 24/7, Day or Night, and track the Sun and Moon, on a schedule, since we have to share the sensor array with only one thing to track at a time.  
+
 
 
