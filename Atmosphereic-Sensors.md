@@ -51,3 +51,11 @@ MAX44009 Digital Ambient light Sensor Light Intensity Sensor Module I2C interfac
  
 
 ![MAX44009](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/MAX44009-Digital-Ambient-light-Sensor.png) 
+
+ 
+
+I2C Ultrasonic Sensor | MB1202-000 I2CXL-MaxSonar-EZ0 | Ranges from 25cm to 765cm 
+
+ 
+
+![Ultrasonic Sensor](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/I2C-Ultrasonic-Sensor.png) 
