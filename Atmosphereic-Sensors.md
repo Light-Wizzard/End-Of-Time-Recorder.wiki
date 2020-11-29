@@ -12,7 +12,7 @@ I will use the BMP280 HiLetgo BMP280 BMP280-3.3 High Precision Digital Atmospher
 
   
 
-Note this does not do Humidity, that is the BME280, and it does not do Barometric Pressure, so do not confuse them, and I will try to stay with all 3.3 Volts for battery power. I have another sensor pack that does Humidity, but I wanted one dedicated to Pressure since it indicates vacuum, as the lack of pressure, and how low does it go, how about a Negative 30 inches of Mercury, keep in mind that a positive 30 inches of mercury in psi = 14.73462 psi, so we are only interested in plus or minus 30 inches of Mercury. 
+Note this does not do Humidity, that is the BME280, and it does not do Barometric Pressure, so do not confuse them, and I will try to stay with all 3.3 Volts for battery power. I have another sensor pack that does Humidity, but I wanted one dedicated to Pressure since it indicates vacuum, as the lack of pressure, and how low does it go, how about a Negative 30 inches of Mercury, keep in mind that a positive 30 inches of mercury in psi = 14.73462 psi, so we are only interested in plus or minus 30 inches of Mercury, we need to know the full range around 0 Atmospheres or 0 PSI, and for those that believe in the Torah, 0 Torr. 
 
   
 
