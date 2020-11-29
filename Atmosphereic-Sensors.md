@@ -109,3 +109,11 @@ The more things I add here, the more things you know I forgot, so never think th
 ![8-Channel-TCA9548A](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/8-Channel-TCA9548A.png) 
 
  
+
+Below is another list of parts to look at, the home page ReadMe.md has a list also. 
+
+ 
+
+[Ozone Sensor](https://www.amazon.com/Gravity-Sensor-Arduino-Raspberry-0-10ppm/dp/B086MSZRFN) 
+
+ 
