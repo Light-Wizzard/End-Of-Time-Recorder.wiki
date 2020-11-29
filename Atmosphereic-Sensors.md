@@ -4,7 +4,7 @@ There are many types of Atmospheric Sensors, besides Gas Analyzers that can dete
 
   
 
-I will use the BMP280 HiLetgo BMP280 BMP280-3.3 High Precision Digital Atmospheric Barometric Pressure Atmospheric Pressure Sensor Replace BMP180/BMP186 3.3V  
+I will use the BMP280-3.3 High Precision Digital Atmospheric Barometric Pressure Atmospheric Pressure Sensor 
 
   
 
@@ -21,6 +21,22 @@ All Sensors should be in a minimum of 3 redundancy, with comparators to find a b
   
 
 Barometric Pressure has a fluctuation table that you can refer to, we will not be using it for its normal intent and will ignore all the measurements in the table since we only want to know when our Magnetosphere is venting Atmosphere, and for how long. 
+
+ 
+
+CS811 Carbon Dioxide CO2 VOCs Air Quality Gas Sensor Module for Arduino 
+
+ 
+
+![CS811](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/CCS811-Carbon-Dioxide.png) 
+
+ 
+
+GY-906 MLX90614ESF Non-contact Infrared Temperature Sensor Module IIC I2C Serial for Arduino 
+
+ 
+
+![MLX90614ESF](https://github.com/Light-Wizzard/End-Of-Time-Recorder/blob/main/images/MLX90614ESF-Non-contact-Infrared-Temperature.png) 
 
  
 
