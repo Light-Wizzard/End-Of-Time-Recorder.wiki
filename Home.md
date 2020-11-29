@@ -18,7 +18,7 @@ I will create Videos and write a book about this device or End of Time Recorder,
 
 I will teach you about all the components, how they work, how to connect them, and test them, and use them for this application, which is to record our Magnetosphere, and track changes in the Magnetic Polarity or our Earth, so we can better predict what day it will Reverse its poles, and we know how to monitor changes in positions, you set up the box to point to Magnetic North, and check to see if that position changes, if it changes by a degree, you need to make sure your Box is repositioned to Magnetic North, to turn off the Alarm, Earthquakes affect these readings, so this device monitors Earthquakes, so it can disregard all reading made during that time, so I will be talking about auto positioners, and lockdown platforms. 
 
-I will be using KiCad, it is Free Open Source and runs on Linux, Mac, and Windows. I use it to design and build the PCB for this device, I can also build the Arduino onboard, even the PI, so we make both the PI and Arduino, on the same PCB, I like this idea, but not every DIY will want to do this, so I will show alternate ways to do everything. 
+I will be using KiCad, it is Free Open Source and runs on Linux, Mac, and Windows. I use it to design and build the PCB for this device, I can also build the Arduino onboard, even the PI, so we make both the Pi and Arduino, on the same PCB, I like this idea, but not every DIY will want to do this, so I will show alternate ways to do everything. 
 
 I will put a PI onboard to program the Arduino, since there will be changes to it, we could make small changes to the Magnetic North position in code, rather than to have to realign it, auto aligners are expensive with lockdowns, but I will design them for DIY options. 
 
@@ -34,7 +34,7 @@ There are many aspects to a device like this, and it can also monitor temperatur
 
 ## Table-of-Content 
 
-  
+0. [Wiki](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki)  
 
 1. [God](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/God) 
 
@@ -42,20 +42,20 @@ There are many aspects to a device like this, and it can also monitor temperatur
 
 3. [Atmospheric-Sensors](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Atmosphereic-Sensors) 
 
-5. [Sensor-Box](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Sensor-Box) 
+4. [Sensor-Box](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Sensor-Box) 
 
-6. [PI](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/PI) 
+5. [PI](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/PI) 
 
-7. [Arduino](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Arduino) 
+6. [Arduino](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Arduino) 
 
-8. [Stellar-Tracker](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Stellar-Tracker) 
+7. [Stellar-Tracker](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Stellar-Tracker) 
 
-9. [Magnetosphere](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Magnetosphere) 
+8. [Magnetosphere](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Magnetosphere) 
 
-10. [DC-Battery-UPS](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/DC-Battery-UPS) 
+9. [DC-Battery-UPS](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/DC-Battery-UPS) 
 
-11. [Cables](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Cables) 
+10. [Cables](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Cables) 
 
-12. [Building](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Building) 
+11. [Building](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Building) 
 
-13. [Videos](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Videos) 
+12. [Videos](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Videos) 
