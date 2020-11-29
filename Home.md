@@ -15,3 +15,17 @@ This project will have a Probe, it is the sensor pack, it will work on a special
 I will cover the different ways to mount this outside, since it will not work indoors, due to AC Wall Voltage Cables acting like Magnetic Antennas broadcasting Electromagnetic Waves of Energy the Magnetometer will get confused by. 
 There are many aspects to a device like this, and it can also monitor temperature and humidity, pressure, Earthquakes, all types of Electromagnetic Fields, even recording their strength, so we need to make sure we are only looking at the Magnetic North signature, so it will take me a while to complete this project, and write books, and make videos, and afford the parts I need to build them, so stay tuned, this page will change in time, but is all about teaching you about God using a Machine.
 
+## Table-of-Content
+
+1. [God](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/God)
+2. [Magnetometers](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Magnetometers)
+3. [Atmosphereic-Sensors](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Atmosphereic-Sensors)
+5. [Sensor-Box](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Sensor-Box)
+6. [PI](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/PI)
+7. [Arduino](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Arduino)
+8. [Stellar-Tracker](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Stellar-Tracker)
+9. [Magnetosphere](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Magnetosphere)
+10. [DC-Battery-UPS](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/DC-Battery-UPS)
+11. [Cables](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Cables)
+12. [Building](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Building)
+13. [Videos](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Videos)
