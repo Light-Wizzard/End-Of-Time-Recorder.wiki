@@ -67,3 +67,8 @@ Digital Airspeed Sensor
 Neutrino Detector
 
 Static Charge Sensor
+
+MQ-4 Methane and Natural Gas (CNG) Analog Sensor
+
+Human Presence Sensor
+
