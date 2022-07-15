@@ -35,27 +35,15 @@ There are many aspects to a device like this, and it can also monitor temperatur
 ## Table-of-Content 
 
 0. [Wiki](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki)  
-
 1. [God](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/God) 
-
 2. [Magnetometers](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Magnetometers) 
-
 3. [Atmospheric-Sensors](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Atmosphereic-Sensors) 
-
 4. [Sensor-Box](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Sensor-Box) 
-
 5. [PI](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/PI) 
-
 6. [Arduino](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Arduino) 
-
 7. [Stellar-Tracker](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Stellar-Tracker) 
-
 8. [Magnetosphere](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Magnetosphere) 
-
 9. [DC-Battery-UPS](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/DC-Battery-UPS) 
-
 10. [Cables](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Cables) 
-
 11. [Building](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Building) 
-
 12. [Videos](https://github.com/Light-Wizzard/End-Of-Time-Recorder/wiki/Videos) 
